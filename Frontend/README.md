@@ -4,6 +4,7 @@ React + Vite frontend for the PinPoint platform.
 
 ## File Structure
 
+```
 Frontend/
 ├── public/
 │   ├── textures/              # 3D model texture files
@@ -25,13 +26,14 @@ Frontend/
 │   │   └── email.js           # Email mutation hooks
 │   └── pages/                 # Top-level page components
 ├── tests/e2e/
-│   └── manufacturer.spec.js   # Simple playwright end-to-end tests
+│   └── manufacturer.spec.js   # Simple Playwright end-to-end tests
 ├── .env.development           # Development environment variables
 ├── .env.local                 # Local environment overrides
 ├── .env.production            # Production environment variables
 ├── index.html                 # App entry HTML
 ├── package.json               # Dependencies and scripts
-└── playwright.config.js       # Playwright test configurationrepo
+└── playwright.config.js       # Playwright test configuration
+```
 
 
 ## First-Time Setup

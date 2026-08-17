@@ -2,47 +2,49 @@
 
 ## File Structure
 
+```
 Backend/
-├── main.py                     # Application entry point, router registration
-├── email_service.py            # Postmark email sending and templating
-├── security.py                 # JWT bearer token authentication dependency
+├── main.py                      # Application entry point, router registration
+├── email_service.py             # Postmark email sending and templating
+├── security.py                  # JWT bearer token authentication dependency
 ├── config/
-│   └── database.py             # Supabase and Groq client configuration
+│   └── database.py              # Supabase and Groq client configuration
 ├── prompts/
-│   └── consultant.py           # Prompt instructions for Groq
+│   └── consultant.py            # Prompt instructions for Groq
 ├── routers/
-│   ├── auth.py                 # User authentication endpoints
-│   ├── consultant.py           # AI consultant chat endpoint
-│   ├── designs.py              # 3D design management endpoints
-│   ├── email_route.py          # Emailing sending/receiving endpoint
-│   ├── manufacturers.py        # Manufacturer data endpoints
-│   ├── reviews.py              # Review submission endpoints
-│   ├── rfq.py                  # Request for Quote endpoints
-│   └── tech_pack.py            # Tech Pack generation endpoint
+│   ├── auth.py                  # User authentication endpoints
+│   ├── consultant.py            # AI consultant chat endpoint
+│   ├── designs.py               # 3D design management endpoints
+│   ├── email_route.py           # Emailing sending/receiving endpoint
+│   ├── manufacturers.py         # Manufacturer data endpoints
+│   ├── reviews.py               # Review submission endpoints
+│   ├── rfq.py                   # Request for Quote endpoints
+│   └── tech_pack.py             # Tech Pack generation endpoint
 ├── scripts/
-│   ├── all_manufacturers.json  # JSON for scraped manufacturers
-│   ├── dataToDB.py             # Scraped JSON -> DB script
-│   ├── dataToTestDB.py         # Scraped JSON -> Test DB script
-│   ├── dbTests.py              # Simple tests for JSON -> DB
-│   ├── newScraper.py           # Optimized version of original scraper
-│   ├── process_log.txt         # Log of JSON -> DB process
-│   ├── scraper.py              # Original scraper
-│   ├── seed_test_log.txt       # Log of JSON -> Test DB process
-│   └── test_manufacturers.json # 10 test manufacturers for test DB
+│   ├── all_manufacturers.json   # JSON for scraped manufacturers
+│   ├── dataToDB.py              # Scraped JSON -> DB script
+│   ├── dataToTestDB.py          # Scraped JSON -> Test DB script
+│   ├── dbTests.py               # Simple tests for JSON -> DB
+│   ├── newScraper.py            # Optimized version of original scraper
+│   ├── process_log.txt          # Log of JSON -> DB process
+│   ├── scraper.py               # Original scraper
+│   ├── seed_test_log.txt        # Log of JSON -> Test DB process
+│   └── test_manufacturers.json  # 10 test manufacturers for test DB
 ├── templates/emails/
-│   ├── base.html               # Outer email layout wrapper
-│   └── footer.html             # PinPoint logo and attribution
+│   ├── base.html                # Outer email layout wrapper
+│   └── footer.html              # PinPoint logo and attribution
 ├── tests/
-│   ├── conftest.py             # Shared fixtures and test client setup
-│   ├── test_auth.py            # Tsts for profile picture upload endpoint
-│   ├── test_consultant.py      # Tests for AI Consultant
-│   ├── test_designs.py         # Tests for 3d design save/delete
-│   ├── test_manufacturers.py   # Tests for manufacurer listing/filtering endpoints
-│   ├── test_reviews.py         # Tests for reviews CRUD endpoints
-│   └── test_rfq.py             # Tests for RFQ submission endpoints.
-├── venv/                       # Virtual Environment
+│   ├── conftest.py              # Shared fixtures and test client setup
+│   ├── test_auth.py             # Tests for profile picture upload endpoint
+│   ├── test_consultant.py       # Tests for AI Consultant
+│   ├── test_designs.py          # Tests for 3d design save/delete
+│   ├── test_manufacturers.py    # Tests for manufacturer listing/filtering endpoints
+│   ├── test_reviews.py          # Tests for reviews CRUD endpoints
+│   └── test_rfq.py              # Tests for RFQ submission endpoints
+├── venv/                        # Virtual environment
 ├── requirements.txt
-└── .env                        # Environment variables (not in repo)
+└── .env                         # Environment variables (not in repo)
+```
 
 ## First-Time Setup
 
