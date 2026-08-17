@@ -4,11 +4,13 @@ PinPoint is a B2B web platform connecting clothing designers and small brands wi
 
 ## Project Structure
 
+```
 PinPoint/
 ├── Backend/       # FastAPI backend — see Backend/README.md
 ├── Frontend/      # React + Vite frontend — see Frontend/README.md
 ├── .gitlab-ci.yml # CICD Pipeline commands
 └── README.md
+```
 
 ## Tech Stack
 
