@@ -1,0 +1,236 @@
+[
+    {
+      "Name": "TEST Manufacturer NY Women",
+      "Company Info": {
+        "Address": "1 Test Ave, New York, NY, 10001",
+        "Phone": "212-000-0001",
+        "Email": "test1@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact One",
+        "Title": "Sales Manager",
+        "Phone": "212-000-0001",
+        "Email": "test1@testmanufacturer.com"
+      },
+      "Locations": ["New York"],
+      "Description": "TEST Manufacturer NY Women - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Sample Making"],
+      "Product Minimums": ["1-10 Proto & Samples", "10-50 Prod"],
+      "Products": {
+        "Evening": ["Cocktail Dresses", "Evening Dresses"],
+        "Sportswear": ["Blouses", "Skirts"]
+      },
+      "Categories": ["Women's"],
+      "Price": ["Better"]
+    },
+    {
+      "Name": "TEST Manufacturer LA Men",
+      "Company Info": {
+        "Address": "2 Test Blvd, Los Angeles, CA, 90001",
+        "Phone": "310-000-0002",
+        "Email": "test2@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Two",
+        "Title": "Sales Manager",
+        "Phone": "310-000-0002",
+        "Email": "test2@testmanufacturer.com"
+      },
+      "Locations": ["Los Angeles"],
+      "Description": "TEST Manufacturer LA Men - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Screen Printing", "Embroidery"],
+      "Product Minimums": ["50-100 Prod", "100-500 Prod"],
+      "Products": {
+        "Sportswear": ["Dress Shirts", "Pants", "Shorts", "T-Shirts"],
+        "Denim": ["Jeans", "Shorts"]
+      },
+      "Categories": ["Men's"],
+      "Price": ["Moderate"]
+    },
+    {
+      "Name": "TEST Manufacturer Chicago Kids",
+      "Company Info": {
+        "Address": "3 Test St, Chicago, IL, 60601",
+        "Phone": "312-000-0003",
+        "Email": "test3@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Three",
+        "Title": "Sales Manager",
+        "Phone": "312-000-0003",
+        "Email": "test3@testmanufacturer.com"
+      },
+      "Locations": ["Chicago"],
+      "Description": "TEST Manufacturer Chicago Kids - seed data entry for testing purposes",
+      "Services": ["Sewing", "Cutting", "Knitting"],
+      "Product Minimums": ["100-500 Prod", "500-1000 Prod"],
+      "Products": {
+        "Sportswear": ["T-Shirts", "Pants", "Shorts"],
+        "Outerwear": ["Jackets", "Hoodies"]
+      },
+      "Categories": ["Kids'"],
+      "Price": ["Budget"]
+    },
+    {
+      "Name": "TEST Manufacturer Dallas Activewear",
+      "Company Info": {
+        "Address": "4 Test Rd, Dallas, TX, 75201",
+        "Phone": "214-000-0004",
+        "Email": "test4@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Four",
+        "Title": "Sales Manager",
+        "Phone": "214-000-0004",
+        "Email": "test4@testmanufacturer.com"
+      },
+      "Locations": ["Dallas"],
+      "Description": "TEST Manufacturer Dallas Activewear - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Dyeing", "Sample Making"],
+      "Product Minimums": ["50-100 Prod", "100-500 Prod"],
+      "Products": {
+        "Activewear": ["Leggings", "Sports Bras", "Tank Tops", "Shorts"]
+      },
+      "Categories": ["Activewear"],
+      "Price": ["Moderate"]
+    },
+    {
+      "Name": "TEST Manufacturer Miami Swimwear",
+      "Company Info": {
+        "Address": "5 Test Lane, Miami, FL, 33101",
+        "Phone": "305-000-0005",
+        "Email": "test5@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Five",
+        "Title": "Sales Manager",
+        "Phone": "305-000-0005",
+        "Email": "test5@testmanufacturer.com"
+      },
+      "Locations": ["Miami"],
+      "Description": "TEST Manufacturer Miami Swimwear - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Sample Making", "Embroidery"],
+      "Product Minimums": ["1-10 Proto & Samples", "10-50 Prod"],
+      "Products": {
+        "Swimwear": ["Bikinis", "One-Pieces", "Board Shorts", "Rash Guards"]
+      },
+      "Categories": ["Women's", "Men's"],
+      "Price": ["Better"]
+    },
+    {
+      "Name": "TEST Manufacturer Seattle Outerwear",
+      "Company Info": {
+        "Address": "6 Test Way, Seattle, WA, 98101",
+        "Phone": "206-000-0006",
+        "Email": "test6@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Six",
+        "Title": "Sales Manager",
+        "Phone": "206-000-0006",
+        "Email": "test6@testmanufacturer.com"
+      },
+      "Locations": ["Seattle"],
+      "Description": "TEST Manufacturer Seattle Outerwear - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Pattern Making", "Sample Making"],
+      "Product Minimums": ["10-50 Prod", "50-100 Prod"],
+      "Products": {
+        "Outerwear": ["Rain Jackets", "Parkas", "Fleece Jackets", "Vests"]
+      },
+      "Categories": ["Men's", "Women's"],
+      "Price": ["Designer"]
+    },
+    {
+      "Name": "TEST Manufacturer Austin Denim",
+      "Company Info": {
+        "Address": "7 Test Dr, Austin, TX, 78701",
+        "Phone": "512-000-0007",
+        "Email": "test7@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Seven",
+        "Title": "Sales Manager",
+        "Phone": "512-000-0007",
+        "Email": "test7@testmanufacturer.com"
+      },
+      "Locations": ["Austin"],
+      "Description": "TEST Manufacturer Austin Denim - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Dyeing", "Distressing"],
+      "Product Minimums": ["100-500 Prod", "500-1000 Prod"],
+      "Products": {
+        "Denim": ["Jeans", "Jackets", "Overalls"]
+      },
+      "Categories": ["Men's", "Women's"],
+      "Price": ["Moderate"]
+    },
+    {
+      "Name": "TEST Manufacturer Boston Formal",
+      "Company Info": {
+        "Address": "8 Test Ct, Boston, MA, 02101",
+        "Phone": "617-000-0008",
+        "Email": "test8@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Eight",
+        "Title": "Sales Manager",
+        "Phone": "617-000-0008",
+        "Email": "test8@testmanufacturer.com"
+      },
+      "Locations": ["Boston"],
+      "Description": "TEST Manufacturer Boston Formal - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Tailoring", "Sample Making", "Pattern Making"],
+      "Product Minimums": ["1-10 Proto & Samples", "10-50 Prod"],
+      "Products": {
+        "Formal": ["Suits", "Dress Shirts", "Trousers", "Blazers"]
+      },
+      "Categories": ["Men's"],
+      "Price": ["Designer"]
+    },
+    {
+      "Name": "TEST Manufacturer Phoenix Budget",
+      "Company Info": {
+        "Address": "9 Test Pl, Phoenix, AZ, 85001",
+        "Phone": "602-000-0009",
+        "Email": "test9@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Nine",
+        "Title": "Sales Manager",
+        "Phone": "602-000-0009",
+        "Email": "test9@testmanufacturer.com"
+      },
+      "Locations": ["Phoenix"],
+      "Description": "TEST Manufacturer Phoenix Budget - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Screen Printing"],
+      "Product Minimums": ["500-1000 Prod", "1000+ Prod"],
+      "Products": {
+        "Sportswear": ["T-Shirts", "Hoodies", "Sweatpants"]
+      },
+      "Categories": ["Unisex"],
+      "Price": ["Budget"]
+    },
+    {
+      "Name": "TEST Manufacturer Portland Sustainable",
+      "Company Info": {
+        "Address": "10 Test Ave, Portland, OR, 97201",
+        "Phone": "503-000-0010",
+        "Email": "test10@testmanufacturer.com"
+      },
+      "Contact": {
+        "Contactee": "Test Contact Ten",
+        "Title": "Sales Manager",
+        "Phone": "503-000-0010",
+        "Email": "test10@testmanufacturer.com"
+      },
+      "Locations": ["Portland"],
+      "Description": "TEST Manufacturer Portland Sustainable - seed data entry for testing purposes",
+      "Services": ["Cutting", "Sewing", "Dyeing", "Sample Making", "Knitting"],
+      "Product Minimums": ["10-50 Prod", "50-100 Prod"],
+      "Products": {
+        "Sportswear": ["Blouses", "Pants", "Dresses"],
+        "Outerwear": ["Jackets", "Vests"]
+      },
+      "Categories": ["Women's", "Unisex"],
+      "Price": ["Better"]
+    }
+  ]

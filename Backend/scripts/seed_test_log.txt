@@ -1,0 +1,881 @@
+2026-03-25 17:48:01,812 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:01,814 - INFO - inserted into manufacturers: TEST Manufacturer NY Women (ID: 1)
+2026-03-25 17:48:02,027 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:02,123 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:02,124 - INFO - inserted service: Cutting (ID: 1)
+2026-03-25 17:48:02,216 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:02,347 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:02,348 - INFO - inserted service: Sewing (ID: 2)
+2026-03-25 17:48:02,431 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:02,525 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:02,525 - INFO - inserted service: Sample Making (ID: 3)
+2026-03-25 17:48:02,610 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:02,698 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:02,698 - INFO - inserted category: Women's (ID: 1)
+2026-03-25 17:48:02,773 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:02,865 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:02,866 - INFO - inserted price: Better (ID: 1)
+2026-03-25 17:48:02,952 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,049 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:03,049 - INFO - inserted minimum: 1-10 Proto & Samples (ID: 1)
+2026-03-25 17:48:03,127 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,241 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:03,242 - INFO - inserted minimum: 10-50 Prod (ID: 2)
+2026-03-25 17:48:03,326 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Evening "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,435 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:03,435 - INFO - inserted product_category: Evening (ID: 1)
+2026-03-25 17:48:03,524 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,609 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:03,610 - INFO - inserted product_category: Sportswear (ID: 2)
+2026-03-25 17:48:03,769 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Evening "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,846 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Cocktail%20Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:48:03,936 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:03,937 - INFO - inserted product_type: Cocktail Dresses under category: Evening
+2026-03-25 17:48:04,024 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Evening%20Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,105 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:04,106 - INFO - inserted product_type: Evening Dresses under category: Evening
+2026-03-25 17:48:04,183 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,258 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blouses "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,350 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:04,351 - INFO - inserted product_type: Blouses under category: Sportswear
+2026-03-25 17:48:04,442 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Skirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,522 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:04,522 - INFO - inserted product_type: Skirts under category: Sportswear
+2026-03-25 17:48:04,600 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,679 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.1&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,758 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:04,759 - INFO - linked manufacturer 1 to service: Cutting
+2026-03-25 17:48:04,828 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,905 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.1&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:04,991 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:04,991 - INFO - linked manufacturer 1 to service: Sewing
+2026-03-25 17:48:05,077 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,164 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.1&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,261 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:05,262 - INFO - linked manufacturer 1 to service: Sample Making
+2026-03-25 17:48:05,344 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,429 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.1&category_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,502 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:05,502 - INFO - linked manufacturer 1 to category: Women's
+2026-03-25 17:48:05,588 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,684 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.1&price_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,766 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:05,767 - INFO - linked manufacturer 1 to price: Better
+2026-03-25 17:48:05,856 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:05,935 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.1&minimum_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,007 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:06,007 - INFO - linked manufacturer 1 to minimum: 1-10 Proto & Samples
+2026-03-25 17:48:06,087 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,189 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.1&minimum_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,265 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:06,265 - INFO - linked manufacturer 1 to minimum: 10-50 Prod
+2026-03-25 17:48:06,337 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Cocktail%20Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,412 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.1&product_type_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,488 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:06,489 - INFO - linked manufacturer 1 to product: Cocktail Dresses
+2026-03-25 17:48:06,561 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Evening%20Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,645 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.1&product_type_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,722 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:06,723 - INFO - linked manufacturer 1 to product: Evening Dresses
+2026-03-25 17:48:06,811 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blouses "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,893 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.1&product_type_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:06,989 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:06,990 - INFO - linked manufacturer 1 to product: Blouses
+2026-03-25 17:48:07,062 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Skirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,137 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.1&product_type_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,233 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:07,233 - INFO - linked manufacturer 1 to product: Skirts
+2026-03-25 17:48:07,234 - INFO - Successfully processed: TEST Manufacturer NY Women
+2026-03-25 17:48:07,323 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:07,324 - INFO - inserted into manufacturers: TEST Manufacturer LA Men (ID: 2)
+2026-03-25 17:48:07,410 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,410 - INFO - service already exists: Cutting
+2026-03-25 17:48:07,487 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,488 - INFO - service already exists: Sewing
+2026-03-25 17:48:07,572 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Screen%20Printing "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,648 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:07,649 - INFO - inserted service: Screen Printing (ID: 4)
+2026-03-25 17:48:07,719 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Embroidery "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,791 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:07,792 - INFO - inserted service: Embroidery (ID: 5)
+2026-03-25 17:48:07,865 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:07,936 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:07,937 - INFO - inserted category: Men's (ID: 2)
+2026-03-25 17:48:08,008 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,083 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:08,085 - INFO - inserted price: Moderate (ID: 2)
+2026-03-25 17:48:08,157 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,233 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:08,234 - INFO - inserted minimum: 50-100 Prod (ID: 3)
+2026-03-25 17:48:08,307 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,399 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:08,400 - INFO - inserted minimum: 100-500 Prod (ID: 4)
+2026-03-25 17:48:08,472 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,472 - INFO - product_category already exists: Sportswear
+2026-03-25 17:48:08,547 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Denim "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,633 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:08,634 - INFO - inserted product_category: Denim (ID: 3)
+2026-03-25 17:48:08,712 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,793 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dress%20Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:08,869 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:08,870 - INFO - inserted product_type: Dress Shirts under category: Sportswear
+2026-03-25 17:48:08,940 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,032 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:09,033 - INFO - inserted product_type: Pants under category: Sportswear
+2026-03-25 17:48:09,121 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,197 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:09,197 - INFO - inserted product_type: Shorts under category: Sportswear
+2026-03-25 17:48:09,285 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,354 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:09,355 - INFO - inserted product_type: T-Shirts under category: Sportswear
+2026-03-25 17:48:09,424 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Denim "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,499 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jeans "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,577 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:09,578 - INFO - inserted product_type: Jeans under category: Denim
+2026-03-25 17:48:09,649 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,650 - INFO - product_type already exists: Shorts
+2026-03-25 17:48:09,724 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,805 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.2&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:09,881 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:09,882 - INFO - linked manufacturer 2 to service: Cutting
+2026-03-25 17:48:09,953 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,023 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.2&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,102 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:10,103 - INFO - linked manufacturer 2 to service: Sewing
+2026-03-25 17:48:10,177 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Screen%20Printing "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,251 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.2&service_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,322 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:10,322 - INFO - linked manufacturer 2 to service: Screen Printing
+2026-03-25 17:48:10,400 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Embroidery "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,479 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.2&service_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,572 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:10,573 - INFO - linked manufacturer 2 to service: Embroidery
+2026-03-25 17:48:10,646 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,725 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.2&category_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:10,824 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:10,824 - INFO - linked manufacturer 2 to category: Men's
+2026-03-25 17:48:10,934 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,065 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.2&price_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,182 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:11,183 - INFO - linked manufacturer 2 to price: Moderate
+2026-03-25 17:48:11,261 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,344 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.2&minimum_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,422 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:11,423 - INFO - linked manufacturer 2 to minimum: 50-100 Prod
+2026-03-25 17:48:11,500 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,578 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.2&minimum_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,650 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:11,651 - INFO - linked manufacturer 2 to minimum: 100-500 Prod
+2026-03-25 17:48:11,723 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dress%20Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,796 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:11,878 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:11,878 - INFO - linked manufacturer 2 to product: Dress Shirts
+2026-03-25 17:48:11,953 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,031 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,113 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:12,116 - INFO - linked manufacturer 2 to product: Pants
+2026-03-25 17:48:12,192 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,264 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,341 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:12,342 - INFO - linked manufacturer 2 to product: Shorts
+2026-03-25 17:48:12,420 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,490 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.8 "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,570 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:12,571 - INFO - linked manufacturer 2 to product: T-Shirts
+2026-03-25 17:48:12,640 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jeans "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,715 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.9 "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,802 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:12,803 - INFO - linked manufacturer 2 to product: Jeans
+2026-03-25 17:48:12,894 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,974 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.2&product_type_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:12,975 - INFO - Successfully processed: TEST Manufacturer LA Men
+2026-03-25 17:48:13,050 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:13,051 - INFO - inserted into manufacturers: TEST Manufacturer Chicago Kids (ID: 3)
+2026-03-25 17:48:13,121 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,122 - INFO - service already exists: Sewing
+2026-03-25 17:48:13,197 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,198 - INFO - service already exists: Cutting
+2026-03-25 17:48:13,274 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Knitting "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,360 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:13,361 - INFO - inserted service: Knitting (ID: 6)
+2026-03-25 17:48:13,439 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Kids%27 "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,512 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:13,513 - INFO - inserted category: Kids' (ID: 3)
+2026-03-25 17:48:13,583 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Budget "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,667 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:13,669 - INFO - inserted price: Budget (ID: 3)
+2026-03-25 17:48:13,748 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,749 - INFO - minimum already exists: 100-500 Prod
+2026-03-25 17:48:13,820 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,895 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:13,896 - INFO - inserted minimum: 500-1000 Prod (ID: 5)
+2026-03-25 17:48:13,966 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:13,967 - INFO - product_category already exists: Sportswear
+2026-03-25 17:48:14,043 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,126 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:14,126 - INFO - inserted product_category: Outerwear (ID: 4)
+2026-03-25 17:48:14,211 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,283 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,284 - INFO - product_type already exists: T-Shirts
+2026-03-25 17:48:14,363 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,364 - INFO - product_type already exists: Pants
+2026-03-25 17:48:14,441 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,441 - INFO - product_type already exists: Shorts
+2026-03-25 17:48:14,527 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,595 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,666 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:14,666 - INFO - inserted product_type: Jackets under category: Outerwear
+2026-03-25 17:48:14,734 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Hoodies "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,806 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:14,806 - INFO - inserted product_type: Hoodies under category: Outerwear
+2026-03-25 17:48:14,877 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:14,972 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.3&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,045 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:15,046 - INFO - linked manufacturer 3 to service: Sewing
+2026-03-25 17:48:15,118 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,192 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.3&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,273 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:15,274 - INFO - linked manufacturer 3 to service: Cutting
+2026-03-25 17:48:15,348 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Knitting "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,421 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.3&service_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,499 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:15,500 - INFO - linked manufacturer 3 to service: Knitting
+2026-03-25 17:48:15,578 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Kids%27 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,648 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.3&category_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,724 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:15,725 - INFO - linked manufacturer 3 to category: Kids'
+2026-03-25 17:48:15,803 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Budget "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,883 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.3&price_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:15,961 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:15,962 - INFO - linked manufacturer 3 to price: Budget
+2026-03-25 17:48:16,046 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,119 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.3&minimum_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,212 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:16,213 - INFO - linked manufacturer 3 to minimum: 100-500 Prod
+2026-03-25 17:48:16,287 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,399 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.3&minimum_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,477 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:16,478 - INFO - linked manufacturer 3 to minimum: 500-1000 Prod
+2026-03-25 17:48:16,561 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,642 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.3&product_type_id=eq.8 "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,722 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:16,724 - INFO - linked manufacturer 3 to product: T-Shirts
+2026-03-25 17:48:16,795 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,864 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.3&product_type_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:48:16,935 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:16,935 - INFO - linked manufacturer 3 to product: Pants
+2026-03-25 17:48:17,003 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,087 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.3&product_type_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,156 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:17,157 - INFO - linked manufacturer 3 to product: Shorts
+2026-03-25 17:48:17,224 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,295 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.3&product_type_id=eq.10 "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,370 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:17,371 - INFO - linked manufacturer 3 to product: Jackets
+2026-03-25 17:48:17,449 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Hoodies "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,526 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.3&product_type_id=eq.11 "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,598 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:17,599 - INFO - linked manufacturer 3 to product: Hoodies
+2026-03-25 17:48:17,599 - INFO - Successfully processed: TEST Manufacturer Chicago Kids
+2026-03-25 17:48:17,670 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:17,671 - INFO - inserted into manufacturers: TEST Manufacturer Dallas Activewear (ID: 4)
+2026-03-25 17:48:17,743 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,745 - INFO - service already exists: Cutting
+2026-03-25 17:48:17,826 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,827 - INFO - service already exists: Sewing
+2026-03-25 17:48:17,898 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:17,968 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:17,969 - INFO - inserted service: Dyeing (ID: 7)
+2026-03-25 17:48:18,049 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,050 - INFO - service already exists: Sample Making
+2026-03-25 17:48:18,120 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Activewear "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,191 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:18,191 - INFO - inserted category: Activewear (ID: 4)
+2026-03-25 17:48:18,264 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,265 - INFO - price already exists: Moderate
+2026-03-25 17:48:18,333 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,334 - INFO - minimum already exists: 50-100 Prod
+2026-03-25 17:48:18,410 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,411 - INFO - minimum already exists: 100-500 Prod
+2026-03-25 17:48:18,489 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Activewear "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,559 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:18,560 - INFO - inserted product_category: Activewear (ID: 5)
+2026-03-25 17:48:18,631 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Activewear "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,698 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Leggings "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,783 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:18,784 - INFO - inserted product_type: Leggings under category: Activewear
+2026-03-25 17:48:18,866 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Sports%20Bras "HTTP/1.1 200 OK"
+2026-03-25 17:48:18,950 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:18,950 - INFO - inserted product_type: Sports Bras under category: Activewear
+2026-03-25 17:48:19,025 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Tank%20Tops "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,104 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:19,106 - INFO - inserted product_type: Tank Tops under category: Activewear
+2026-03-25 17:48:19,174 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,174 - INFO - product_type already exists: Shorts
+2026-03-25 17:48:19,277 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,415 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.4&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,496 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:19,498 - INFO - linked manufacturer 4 to service: Cutting
+2026-03-25 17:48:19,578 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,651 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.4&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,723 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:19,724 - INFO - linked manufacturer 4 to service: Sewing
+2026-03-25 17:48:19,795 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,868 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.4&service_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:19,945 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:19,945 - INFO - linked manufacturer 4 to service: Dyeing
+2026-03-25 17:48:20,022 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,094 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.4&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,184 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:20,185 - INFO - linked manufacturer 4 to service: Sample Making
+2026-03-25 17:48:20,260 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Activewear "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,331 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.4&category_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,419 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:20,420 - INFO - linked manufacturer 4 to category: Activewear
+2026-03-25 17:48:20,494 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,580 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.4&price_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,708 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:20,709 - INFO - linked manufacturer 4 to price: Moderate
+2026-03-25 17:48:20,789 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,865 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.4&minimum_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:20,939 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:20,939 - INFO - linked manufacturer 4 to minimum: 50-100 Prod
+2026-03-25 17:48:21,014 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,089 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.4&minimum_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,169 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:21,171 - INFO - linked manufacturer 4 to minimum: 100-500 Prod
+2026-03-25 17:48:21,243 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Leggings "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,318 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.4&product_type_id=eq.12 "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,399 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:21,400 - INFO - linked manufacturer 4 to product: Leggings
+2026-03-25 17:48:21,471 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Sports%20Bras "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,540 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.4&product_type_id=eq.13 "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,613 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:21,614 - INFO - linked manufacturer 4 to product: Sports Bras
+2026-03-25 17:48:21,689 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Tank%20Tops "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,761 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.4&product_type_id=eq.14 "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,847 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:21,848 - INFO - linked manufacturer 4 to product: Tank Tops
+2026-03-25 17:48:21,920 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:21,993 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.4&product_type_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,079 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:22,080 - INFO - linked manufacturer 4 to product: Shorts
+2026-03-25 17:48:22,080 - INFO - Successfully processed: TEST Manufacturer Dallas Activewear
+2026-03-25 17:48:22,152 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:22,153 - INFO - inserted into manufacturers: TEST Manufacturer Miami Swimwear (ID: 5)
+2026-03-25 17:48:22,225 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,228 - INFO - service already exists: Cutting
+2026-03-25 17:48:22,300 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,301 - INFO - service already exists: Sewing
+2026-03-25 17:48:22,377 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,378 - INFO - service already exists: Sample Making
+2026-03-25 17:48:22,450 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Embroidery "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,451 - INFO - service already exists: Embroidery
+2026-03-25 17:48:22,530 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,531 - INFO - category already exists: Women's
+2026-03-25 17:48:22,608 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,608 - INFO - category already exists: Men's
+2026-03-25 17:48:22,691 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,692 - INFO - price already exists: Better
+2026-03-25 17:48:22,765 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,766 - INFO - minimum already exists: 1-10 Proto & Samples
+2026-03-25 17:48:22,853 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,853 - INFO - minimum already exists: 10-50 Prod
+2026-03-25 17:48:22,925 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Swimwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:22,995 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:22,996 - INFO - inserted product_category: Swimwear (ID: 6)
+2026-03-25 17:48:23,071 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Swimwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,203 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Bikinis "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,273 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:23,274 - INFO - inserted product_type: Bikinis under category: Swimwear
+2026-03-25 17:48:23,349 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.One-Pieces "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,424 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:23,424 - INFO - inserted product_type: One-Pieces under category: Swimwear
+2026-03-25 17:48:23,506 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Board%20Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,576 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:23,576 - INFO - inserted product_type: Board Shorts under category: Swimwear
+2026-03-25 17:48:23,650 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Rash%20Guards "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,724 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:23,725 - INFO - inserted product_type: Rash Guards under category: Swimwear
+2026-03-25 17:48:23,798 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,874 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.5&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:23,945 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:23,946 - INFO - linked manufacturer 5 to service: Cutting
+2026-03-25 17:48:24,018 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,089 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.5&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,164 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:24,165 - INFO - linked manufacturer 5 to service: Sewing
+2026-03-25 17:48:24,247 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,317 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.5&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,387 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:24,388 - INFO - linked manufacturer 5 to service: Sample Making
+2026-03-25 17:48:24,458 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Embroidery "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,557 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.5&service_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,635 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:24,636 - INFO - linked manufacturer 5 to service: Embroidery
+2026-03-25 17:48:24,714 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,783 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.5&category_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:24,853 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:24,854 - INFO - linked manufacturer 5 to category: Women's
+2026-03-25 17:48:24,931 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,004 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.5&category_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,093 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:25,094 - INFO - linked manufacturer 5 to category: Men's
+2026-03-25 17:48:25,170 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,251 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.5&price_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,320 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:25,321 - INFO - linked manufacturer 5 to price: Better
+2026-03-25 17:48:25,394 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,462 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.5&minimum_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,545 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:25,546 - INFO - linked manufacturer 5 to minimum: 1-10 Proto & Samples
+2026-03-25 17:48:25,628 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,712 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.5&minimum_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,783 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:25,784 - INFO - linked manufacturer 5 to minimum: 10-50 Prod
+2026-03-25 17:48:25,856 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Bikinis "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,924 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.5&product_type_id=eq.15 "HTTP/1.1 200 OK"
+2026-03-25 17:48:25,994 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:25,994 - INFO - linked manufacturer 5 to product: Bikinis
+2026-03-25 17:48:26,065 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.One-Pieces "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,141 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.5&product_type_id=eq.16 "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,228 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:26,229 - INFO - linked manufacturer 5 to product: One-Pieces
+2026-03-25 17:48:26,307 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Board%20Shorts "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,377 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.5&product_type_id=eq.17 "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,452 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:26,453 - INFO - linked manufacturer 5 to product: Board Shorts
+2026-03-25 17:48:26,535 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Rash%20Guards "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,609 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.5&product_type_id=eq.18 "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,691 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:26,691 - INFO - linked manufacturer 5 to product: Rash Guards
+2026-03-25 17:48:26,692 - INFO - Successfully processed: TEST Manufacturer Miami Swimwear
+2026-03-25 17:48:26,765 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:26,766 - INFO - inserted into manufacturers: TEST Manufacturer Seattle Outerwear (ID: 6)
+2026-03-25 17:48:26,839 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,839 - INFO - service already exists: Cutting
+2026-03-25 17:48:26,912 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:26,913 - INFO - service already exists: Sewing
+2026-03-25 17:48:26,983 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Pattern%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,055 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:27,056 - INFO - inserted service: Pattern Making (ID: 8)
+2026-03-25 17:48:27,123 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,124 - INFO - service already exists: Sample Making
+2026-03-25 17:48:27,195 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,196 - INFO - category already exists: Men's
+2026-03-25 17:48:27,279 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,280 - INFO - category already exists: Women's
+2026-03-25 17:48:27,354 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Designer "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,430 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:27,431 - INFO - inserted price: Designer (ID: 4)
+2026-03-25 17:48:27,499 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,499 - INFO - minimum already exists: 10-50 Prod
+2026-03-25 17:48:27,573 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,573 - INFO - minimum already exists: 50-100 Prod
+2026-03-25 17:48:27,641 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,642 - INFO - product_category already exists: Outerwear
+2026-03-25 17:48:27,712 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,791 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Rain%20Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:27,880 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:27,881 - INFO - inserted product_type: Rain Jackets under category: Outerwear
+2026-03-25 17:48:27,950 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Parkas "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,028 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:28,029 - INFO - inserted product_type: Parkas under category: Outerwear
+2026-03-25 17:48:28,122 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Fleece%20Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,196 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:28,197 - INFO - inserted product_type: Fleece Jackets under category: Outerwear
+2026-03-25 17:48:28,273 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Vests "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,346 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:28,348 - INFO - inserted product_type: Vests under category: Outerwear
+2026-03-25 17:48:28,422 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,494 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.6&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,570 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:28,571 - INFO - linked manufacturer 6 to service: Cutting
+2026-03-25 17:48:28,646 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,731 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.6&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,806 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:28,806 - INFO - linked manufacturer 6 to service: Sewing
+2026-03-25 17:48:28,884 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Pattern%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:28,957 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.6&service_id=eq.8 "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,090 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:29,091 - INFO - linked manufacturer 6 to service: Pattern Making
+2026-03-25 17:48:29,164 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,235 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.6&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,308 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:29,309 - INFO - linked manufacturer 6 to service: Sample Making
+2026-03-25 17:48:29,383 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,455 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.6&category_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,527 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:29,528 - INFO - linked manufacturer 6 to category: Men's
+2026-03-25 17:48:29,596 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,668 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.6&category_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,744 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:29,745 - INFO - linked manufacturer 6 to category: Women's
+2026-03-25 17:48:29,817 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Designer "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,888 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.6&price_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:29,958 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:29,959 - INFO - linked manufacturer 6 to price: Designer
+2026-03-25 17:48:30,031 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,099 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.6&minimum_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,177 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:30,177 - INFO - linked manufacturer 6 to minimum: 10-50 Prod
+2026-03-25 17:48:30,253 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,320 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.6&minimum_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,391 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:30,392 - INFO - linked manufacturer 6 to minimum: 50-100 Prod
+2026-03-25 17:48:30,462 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Rain%20Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,549 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.6&product_type_id=eq.19 "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,618 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:30,618 - INFO - linked manufacturer 6 to product: Rain Jackets
+2026-03-25 17:48:30,694 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Parkas "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,768 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.6&product_type_id=eq.20 "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,843 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:30,843 - INFO - linked manufacturer 6 to product: Parkas
+2026-03-25 17:48:30,922 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Fleece%20Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:30,990 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.6&product_type_id=eq.21 "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,070 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:31,070 - INFO - linked manufacturer 6 to product: Fleece Jackets
+2026-03-25 17:48:31,144 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Vests "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,221 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.6&product_type_id=eq.22 "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,295 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:31,296 - INFO - linked manufacturer 6 to product: Vests
+2026-03-25 17:48:31,296 - INFO - Successfully processed: TEST Manufacturer Seattle Outerwear
+2026-03-25 17:48:31,374 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:31,376 - INFO - inserted into manufacturers: TEST Manufacturer Austin Denim (ID: 7)
+2026-03-25 17:48:31,452 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,452 - INFO - service already exists: Cutting
+2026-03-25 17:48:31,525 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,526 - INFO - service already exists: Sewing
+2026-03-25 17:48:31,597 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,598 - INFO - service already exists: Dyeing
+2026-03-25 17:48:31,669 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Distressing "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,751 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:31,752 - INFO - inserted service: Distressing (ID: 9)
+2026-03-25 17:48:31,826 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,827 - INFO - category already exists: Men's
+2026-03-25 17:48:31,904 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,905 - INFO - category already exists: Women's
+2026-03-25 17:48:31,978 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:31,978 - INFO - price already exists: Moderate
+2026-03-25 17:48:32,049 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,051 - INFO - minimum already exists: 100-500 Prod
+2026-03-25 17:48:32,121 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,122 - INFO - minimum already exists: 500-1000 Prod
+2026-03-25 17:48:32,194 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Denim "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,194 - INFO - product_category already exists: Denim
+2026-03-25 17:48:32,282 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Denim "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,370 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jeans "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,370 - INFO - product_type already exists: Jeans
+2026-03-25 17:48:32,445 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,446 - INFO - product_type already exists: Jackets
+2026-03-25 17:48:32,516 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Overalls "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,597 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:32,598 - INFO - inserted product_type: Overalls under category: Denim
+2026-03-25 17:48:32,677 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,772 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.7&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:32,844 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:32,844 - INFO - linked manufacturer 7 to service: Cutting
+2026-03-25 17:48:32,938 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,011 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.7&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,091 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:33,092 - INFO - linked manufacturer 7 to service: Sewing
+2026-03-25 17:48:33,163 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,241 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.7&service_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,331 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:33,332 - INFO - linked manufacturer 7 to service: Dyeing
+2026-03-25 17:48:33,440 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Distressing "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,510 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.7&service_id=eq.9 "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,600 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:33,602 - INFO - linked manufacturer 7 to service: Distressing
+2026-03-25 17:48:33,683 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,779 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.7&category_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:33,852 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:33,854 - INFO - linked manufacturer 7 to category: Men's
+2026-03-25 17:48:33,932 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,012 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.7&category_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,097 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:34,097 - INFO - linked manufacturer 7 to category: Women's
+2026-03-25 17:48:34,172 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Moderate "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,247 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.7&price_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,325 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:34,326 - INFO - linked manufacturer 7 to price: Moderate
+2026-03-25 17:48:34,397 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.100-500%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,472 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.7&minimum_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,564 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:34,566 - INFO - linked manufacturer 7 to minimum: 100-500 Prod
+2026-03-25 17:48:34,647 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,725 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.7&minimum_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,796 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:34,797 - INFO - linked manufacturer 7 to minimum: 500-1000 Prod
+2026-03-25 17:48:34,869 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jeans "HTTP/1.1 200 OK"
+2026-03-25 17:48:34,955 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.7&product_type_id=eq.9 "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,038 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:35,039 - INFO - linked manufacturer 7 to product: Jeans
+2026-03-25 17:48:35,123 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,206 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.7&product_type_id=eq.10 "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,277 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:35,277 - INFO - linked manufacturer 7 to product: Jackets
+2026-03-25 17:48:35,353 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Overalls "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,433 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.7&product_type_id=eq.23 "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,550 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:35,550 - INFO - linked manufacturer 7 to product: Overalls
+2026-03-25 17:48:35,550 - INFO - Successfully processed: TEST Manufacturer Austin Denim
+2026-03-25 17:48:35,632 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:35,633 - INFO - inserted into manufacturers: TEST Manufacturer Boston Formal (ID: 8)
+2026-03-25 17:48:35,722 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,722 - INFO - service already exists: Cutting
+2026-03-25 17:48:35,810 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,811 - INFO - service already exists: Sewing
+2026-03-25 17:48:35,887 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Tailoring "HTTP/1.1 200 OK"
+2026-03-25 17:48:35,960 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services "HTTP/1.1 201 Created"
+2026-03-25 17:48:35,960 - INFO - inserted service: Tailoring (ID: 10)
+2026-03-25 17:48:36,027 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,027 - INFO - service already exists: Sample Making
+2026-03-25 17:48:36,099 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Pattern%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,100 - INFO - service already exists: Pattern Making
+2026-03-25 17:48:36,180 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,181 - INFO - category already exists: Men's
+2026-03-25 17:48:36,263 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Designer "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,263 - INFO - price already exists: Designer
+2026-03-25 17:48:36,342 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,344 - INFO - minimum already exists: 1-10 Proto & Samples
+2026-03-25 17:48:36,423 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,424 - INFO - minimum already exists: 10-50 Prod
+2026-03-25 17:48:36,504 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Formal "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,588 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:36,589 - INFO - inserted product_category: Formal (ID: 7)
+2026-03-25 17:48:36,663 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Formal "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,738 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Suits "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,819 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:36,820 - INFO - inserted product_type: Suits under category: Formal
+2026-03-25 17:48:36,896 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dress%20Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:36,897 - INFO - product_type already exists: Dress Shirts
+2026-03-25 17:48:36,974 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Trousers "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,051 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:37,052 - INFO - inserted product_type: Trousers under category: Formal
+2026-03-25 17:48:37,132 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blazers "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,227 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:37,228 - INFO - inserted product_type: Blazers under category: Formal
+2026-03-25 17:48:37,329 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,420 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.8&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,500 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:37,502 - INFO - linked manufacturer 8 to service: Cutting
+2026-03-25 17:48:37,604 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,694 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.8&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:37,839 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:37,840 - INFO - linked manufacturer 8 to service: Sewing
+2026-03-25 17:48:37,929 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Tailoring "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,011 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.8&service_id=eq.10 "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,129 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:38,129 - INFO - linked manufacturer 8 to service: Tailoring
+2026-03-25 17:48:38,240 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,345 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.8&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,453 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:38,454 - INFO - linked manufacturer 8 to service: Sample Making
+2026-03-25 17:48:38,533 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Pattern%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,623 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.8&service_id=eq.8 "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,748 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:38,749 - INFO - linked manufacturer 8 to service: Pattern Making
+2026-03-25 17:48:38,866 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Men%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:38,960 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.8&category_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:39,066 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:39,067 - INFO - linked manufacturer 8 to category: Men's
+2026-03-25 17:48:39,164 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Designer "HTTP/1.1 200 OK"
+2026-03-25 17:48:39,260 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.8&price_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:39,376 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:39,377 - INFO - linked manufacturer 8 to price: Designer
+2026-03-25 17:48:39,458 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.1-10%20Proto%20%26%20Samples "HTTP/1.1 200 OK"
+2026-03-25 17:48:39,572 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.8&minimum_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:39,822 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:39,822 - INFO - linked manufacturer 8 to minimum: 1-10 Proto & Samples
+2026-03-25 17:48:40,027 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:40,168 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.8&minimum_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:40,372 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:40,373 - INFO - linked manufacturer 8 to minimum: 10-50 Prod
+2026-03-25 17:48:40,540 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Suits "HTTP/1.1 200 OK"
+2026-03-25 17:48:40,717 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.8&product_type_id=eq.24 "HTTP/1.1 200 OK"
+2026-03-25 17:48:40,886 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:40,887 - INFO - linked manufacturer 8 to product: Suits
+2026-03-25 17:48:41,090 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dress%20Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:41,246 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.8&product_type_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:41,405 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:41,406 - INFO - linked manufacturer 8 to product: Dress Shirts
+2026-03-25 17:48:41,572 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Trousers "HTTP/1.1 200 OK"
+2026-03-25 17:48:41,732 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.8&product_type_id=eq.25 "HTTP/1.1 200 OK"
+2026-03-25 17:48:41,815 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:41,816 - INFO - linked manufacturer 8 to product: Trousers
+2026-03-25 17:48:41,934 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blazers "HTTP/1.1 200 OK"
+2026-03-25 17:48:42,082 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.8&product_type_id=eq.26 "HTTP/1.1 200 OK"
+2026-03-25 17:48:42,181 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:42,182 - INFO - linked manufacturer 8 to product: Blazers
+2026-03-25 17:48:42,182 - INFO - Successfully processed: TEST Manufacturer Boston Formal
+2026-03-25 17:48:42,332 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:42,334 - INFO - inserted into manufacturers: TEST Manufacturer Phoenix Budget (ID: 9)
+2026-03-25 17:48:42,496 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:42,497 - INFO - service already exists: Cutting
+2026-03-25 17:48:42,654 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:42,655 - INFO - service already exists: Sewing
+2026-03-25 17:48:42,820 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Screen%20Printing "HTTP/1.1 200 OK"
+2026-03-25 17:48:42,821 - INFO - service already exists: Screen Printing
+2026-03-25 17:48:43,004 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Unisex "HTTP/1.1 200 OK"
+2026-03-25 17:48:43,153 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:43,154 - INFO - inserted category: Unisex (ID: 5)
+2026-03-25 17:48:43,349 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Budget "HTTP/1.1 200 OK"
+2026-03-25 17:48:43,350 - INFO - price already exists: Budget
+2026-03-25 17:48:43,566 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:43,567 - INFO - minimum already exists: 500-1000 Prod
+2026-03-25 17:48:43,765 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.1000%2B%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:44,015 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:44,016 - INFO - inserted minimum: 1000+ Prod (ID: 6)
+2026-03-25 17:48:44,187 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:44,187 - INFO - product_category already exists: Sportswear
+2026-03-25 17:48:44,369 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:44,548 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:44,549 - INFO - product_type already exists: T-Shirts
+2026-03-25 17:48:44,789 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Hoodies "HTTP/1.1 200 OK"
+2026-03-25 17:48:44,789 - INFO - product_type already exists: Hoodies
+2026-03-25 17:48:44,991 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Sweatpants "HTTP/1.1 200 OK"
+2026-03-25 17:48:45,181 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:45,182 - INFO - inserted product_type: Sweatpants under category: Sportswear
+2026-03-25 17:48:45,321 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:45,519 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.9&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:45,642 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:45,645 - INFO - linked manufacturer 9 to service: Cutting
+2026-03-25 17:48:45,805 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:45,995 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.9&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:46,221 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:46,222 - INFO - linked manufacturer 9 to service: Sewing
+2026-03-25 17:48:46,418 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Screen%20Printing "HTTP/1.1 200 OK"
+2026-03-25 17:48:46,623 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.9&service_id=eq.4 "HTTP/1.1 200 OK"
+2026-03-25 17:48:46,834 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:46,835 - INFO - linked manufacturer 9 to service: Screen Printing
+2026-03-25 17:48:47,006 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Unisex "HTTP/1.1 200 OK"
+2026-03-25 17:48:47,269 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.9&category_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:47,559 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:47,561 - INFO - linked manufacturer 9 to category: Unisex
+2026-03-25 17:48:47,763 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Budget "HTTP/1.1 200 OK"
+2026-03-25 17:48:47,940 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.9&price_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:48,125 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:48,127 - INFO - linked manufacturer 9 to price: Budget
+2026-03-25 17:48:48,348 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.500-1000%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:48,568 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.9&minimum_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:48,763 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:48,764 - INFO - linked manufacturer 9 to minimum: 500-1000 Prod
+2026-03-25 17:48:48,845 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.1000%2B%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:48,936 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.9&minimum_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:48:49,063 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:49,064 - INFO - linked manufacturer 9 to minimum: 1000+ Prod
+2026-03-25 17:48:49,232 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.T-Shirts "HTTP/1.1 200 OK"
+2026-03-25 17:48:49,358 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.9&product_type_id=eq.8 "HTTP/1.1 200 OK"
+2026-03-25 17:48:49,549 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:49,550 - INFO - linked manufacturer 9 to product: T-Shirts
+2026-03-25 17:48:49,646 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Hoodies "HTTP/1.1 200 OK"
+2026-03-25 17:48:49,763 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.9&product_type_id=eq.11 "HTTP/1.1 200 OK"
+2026-03-25 17:48:49,904 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:49,905 - INFO - linked manufacturer 9 to product: Hoodies
+2026-03-25 17:48:50,106 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Sweatpants "HTTP/1.1 200 OK"
+2026-03-25 17:48:50,274 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.9&product_type_id=eq.27 "HTTP/1.1 200 OK"
+2026-03-25 17:48:50,524 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:48:50,524 - INFO - linked manufacturer 9 to product: Sweatpants
+2026-03-25 17:48:50,524 - INFO - Successfully processed: TEST Manufacturer Phoenix Budget
+2026-03-25 17:48:50,882 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturers "HTTP/1.1 201 Created"
+2026-03-25 17:48:50,884 - INFO - inserted into manufacturers: TEST Manufacturer Portland Sustainable (ID: 10)
+2026-03-25 17:48:51,181 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:51,182 - INFO - service already exists: Cutting
+2026-03-25 17:48:51,361 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:51,362 - INFO - service already exists: Sewing
+2026-03-25 17:48:51,557 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:51,558 - INFO - service already exists: Dyeing
+2026-03-25 17:48:51,799 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:51,800 - INFO - service already exists: Sample Making
+2026-03-25 17:48:52,137 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_name&service_name=eq.Knitting "HTTP/1.1 200 OK"
+2026-03-25 17:48:52,139 - INFO - service already exists: Knitting
+2026-03-25 17:48:52,369 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:52,369 - INFO - category already exists: Women's
+2026-03-25 17:48:52,702 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_name&category_name=eq.Unisex "HTTP/1.1 200 OK"
+2026-03-25 17:48:52,702 - INFO - category already exists: Unisex
+2026-03-25 17:48:53,011 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_level&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:53,012 - INFO - price already exists: Better
+2026-03-25 17:48:53,281 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:53,282 - INFO - minimum already exists: 10-50 Prod
+2026-03-25 17:48:53,557 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_range&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:53,558 - INFO - minimum already exists: 50-100 Prod
+2026-03-25 17:48:53,848 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:53,848 - INFO - product_category already exists: Sportswear
+2026-03-25 17:48:54,132 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:54,133 - INFO - product_category already exists: Outerwear
+2026-03-25 17:48:54,274 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Sportswear "HTTP/1.1 200 OK"
+2026-03-25 17:48:54,414 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blouses "HTTP/1.1 200 OK"
+2026-03-25 17:48:54,415 - INFO - product_type already exists: Blouses
+2026-03-25 17:48:54,540 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:48:54,541 - INFO - product_type already exists: Pants
+2026-03-25 17:48:54,638 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:48:54,762 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types "HTTP/1.1 201 Created"
+2026-03-25 17:48:54,763 - INFO - inserted product_type: Dresses under category: Sportswear
+2026-03-25 17:48:54,968 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_categories?select=product_category_id&category_name=eq.Outerwear "HTTP/1.1 200 OK"
+2026-03-25 17:48:55,082 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:48:55,083 - INFO - product_type already exists: Jackets
+2026-03-25 17:48:55,203 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Vests "HTTP/1.1 200 OK"
+2026-03-25 17:48:55,203 - INFO - product_type already exists: Vests
+2026-03-25 17:48:55,347 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Cutting "HTTP/1.1 200 OK"
+2026-03-25 17:48:55,514 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.10&service_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:55,861 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:55,862 - INFO - linked manufacturer 10 to service: Cutting
+2026-03-25 17:48:56,085 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sewing "HTTP/1.1 200 OK"
+2026-03-25 17:48:56,267 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.10&service_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:56,433 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:56,434 - INFO - linked manufacturer 10 to service: Sewing
+2026-03-25 17:48:56,587 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Dyeing "HTTP/1.1 200 OK"
+2026-03-25 17:48:56,734 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.10&service_id=eq.7 "HTTP/1.1 200 OK"
+2026-03-25 17:48:56,908 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:56,908 - INFO - linked manufacturer 10 to service: Dyeing
+2026-03-25 17:48:57,012 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Sample%20Making "HTTP/1.1 200 OK"
+2026-03-25 17:48:57,283 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.10&service_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:48:57,413 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:57,414 - INFO - linked manufacturer 10 to service: Sample Making
+2026-03-25 17:48:57,613 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/services?select=service_id&service_name=eq.Knitting "HTTP/1.1 200 OK"
+2026-03-25 17:48:57,833 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services?select=%2A&manufacturer_id=eq.10&service_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:48:58,038 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_services "HTTP/1.1 201 Created"
+2026-03-25 17:48:58,039 - INFO - linked manufacturer 10 to service: Knitting
+2026-03-25 17:48:58,204 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Women%27s "HTTP/1.1 200 OK"
+2026-03-25 17:48:58,388 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.10&category_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:58,585 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:58,586 - INFO - linked manufacturer 10 to category: Women's
+2026-03-25 17:48:58,713 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/categories?select=category_id&category_name=eq.Unisex "HTTP/1.1 200 OK"
+2026-03-25 17:48:58,816 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories?select=%2A&manufacturer_id=eq.10&category_id=eq.5 "HTTP/1.1 200 OK"
+2026-03-25 17:48:58,897 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_categories "HTTP/1.1 201 Created"
+2026-03-25 17:48:58,897 - INFO - linked manufacturer 10 to category: Unisex
+2026-03-25 17:48:58,975 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/prices?select=price_id&price_level=eq.Better "HTTP/1.1 200 OK"
+2026-03-25 17:48:59,069 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices?select=%2A&manufacturer_id=eq.10&price_id=eq.1 "HTTP/1.1 200 OK"
+2026-03-25 17:48:59,155 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_prices "HTTP/1.1 201 Created"
+2026-03-25 17:48:59,156 - INFO - linked manufacturer 10 to price: Better
+2026-03-25 17:48:59,261 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.10-50%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:59,475 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.10&minimum_id=eq.2 "HTTP/1.1 200 OK"
+2026-03-25 17:48:59,614 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:48:59,615 - INFO - linked manufacturer 10 to minimum: 10-50 Prod
+2026-03-25 17:48:59,795 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/minimums?select=minimum_id&minimum_range=eq.50-100%20Prod "HTTP/1.1 200 OK"
+2026-03-25 17:48:59,956 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums?select=%2A&manufacturer_id=eq.10&minimum_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:49:00,132 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_minimums "HTTP/1.1 201 Created"
+2026-03-25 17:49:00,132 - INFO - linked manufacturer 10 to minimum: 50-100 Prod
+2026-03-25 17:49:00,273 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Blouses "HTTP/1.1 200 OK"
+2026-03-25 17:49:00,433 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.10&product_type_id=eq.3 "HTTP/1.1 200 OK"
+2026-03-25 17:49:00,635 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:49:00,636 - INFO - linked manufacturer 10 to product: Blouses
+2026-03-25 17:49:00,836 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Pants "HTTP/1.1 200 OK"
+2026-03-25 17:49:01,067 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.10&product_type_id=eq.6 "HTTP/1.1 200 OK"
+2026-03-25 17:49:01,262 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:49:01,263 - INFO - linked manufacturer 10 to product: Pants
+2026-03-25 17:49:01,403 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Dresses "HTTP/1.1 200 OK"
+2026-03-25 17:49:01,634 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.10&product_type_id=eq.28 "HTTP/1.1 200 OK"
+2026-03-25 17:49:01,757 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:49:01,758 - INFO - linked manufacturer 10 to product: Dresses
+2026-03-25 17:49:01,942 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Jackets "HTTP/1.1 200 OK"
+2026-03-25 17:49:02,075 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.10&product_type_id=eq.10 "HTTP/1.1 200 OK"
+2026-03-25 17:49:02,313 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:49:02,314 - INFO - linked manufacturer 10 to product: Jackets
+2026-03-25 17:49:02,502 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/product_types?select=product_type_id&product_type_name=eq.Vests "HTTP/1.1 200 OK"
+2026-03-25 17:49:02,702 - INFO - HTTP Request: GET https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products?select=%2A&manufacturer_id=eq.10&product_type_id=eq.22 "HTTP/1.1 200 OK"
+2026-03-25 17:49:02,864 - INFO - HTTP Request: POST https://vcpjqyclxfzelptucxlo.supabase.co/rest/v1/manufacturer_products "HTTP/1.1 201 Created"
+2026-03-25 17:49:02,865 - INFO - linked manufacturer 10 to product: Vests
+2026-03-25 17:49:02,865 - INFO - Successfully processed: TEST Manufacturer Portland Sustainable
+2026-03-25 17:49:02,865 - INFO - SUMMARY: 10 succeeded, 0 failed

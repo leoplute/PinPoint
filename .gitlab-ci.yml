@@ -1,0 +1,41 @@
+stages:
+  - test
+  - deploy
+
+
+test-backend:
+  stage: test
+  only:
+    - main
+  before_script:
+    - cd Backend
+    - python3 -m venv venv
+    - source venv/bin/activate
+    - pip install -r requirements.txt
+  script:
+    - source venv/bin/activate
+    - pytest tests/test_manufacturers.py tests/test_rfq.py tests/test_reviews.py tests/test_designs.py tests/test_auth.py -v
+
+
+test-frontend:
+  stage: test
+  only:
+    - main
+  before_script:
+    - cd Frontend
+    - npm install
+    - npx playwright install chromium
+  script:
+    - npx playwright test
+
+deploy:
+  stage: deploy
+  only:
+    - main
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | ssh-add -
+    - mkdir -p ~/.ssh
+    - ssh-keyscan -H $EC2_HOST >> ~/.ssh/known_hosts
+  script:
+    - ssh ubuntu@$EC2_HOST "bash ~/update.sh"
